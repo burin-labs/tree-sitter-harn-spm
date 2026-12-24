@@ -7,7 +7,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tree-sitter/swift-tree-sitter.git",
-            .upToNextMinor(from: "0.25.0")
+            "0.9.0"..<"0.26.0"
         )
     ],
     targets: [
