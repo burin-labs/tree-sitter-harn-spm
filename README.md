@@ -28,6 +28,7 @@ channel.
 
 ## License
 
-MIT (matches the wrapper); the vendored grammar is dual-licensed
-MIT/Apache-2.0 from the parent [`burin-labs/harn`](https://github.com/burin-labs/harn)
-repo.
+The wrapper and the grammar it vendors from
+[`burin-labs/harn`](https://github.com/burin-labs/harn) are both licensed under
+either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option.
