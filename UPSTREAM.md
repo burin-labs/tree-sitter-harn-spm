@@ -14,10 +14,10 @@ build it without needing `tree-sitter-cli`.
 
 | Field | Value |
 | --- | --- |
-| Last reviewed commit | `de3291c8c43a695a4e2e75d62c966996dd21f0c2` |
-| Harn release tag | `v0.10.205` |
-| Provenance | re-vendored from the harn repo's `tree-sitter-harn/` tree at tag `v0.10.205` on 2026-12-24 |
-| Latest harn-repo commit touching `tree-sitter-harn/src/parser.c` as of 2026-12-24 | `580e966898634f279f5d7d1deda31afdb991e893` |
+| Last reviewed commit | `9261b53207d50c27e0a17c8e527b4f306f8a8255` |
+| Harn release tag | `v0.10.207` |
+| Provenance | re-vendored from the harn repo's `tree-sitter-harn/` tree at tag `v0.10.207` on 2027-01-01 |
+| Latest harn-repo commit touching `tree-sitter-harn/src/parser.c` as of 2027-01-01 | `fd7e27e17c145efab5f6fd1e1dac2ecef6f6cf02` |
 
 When you re-vendor, update **Last reviewed commit** to the exact `harn` SHA
 whose `tree-sitter-harn/src/parser.c` you copied in, and bump the date.
